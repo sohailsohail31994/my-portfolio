@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Portfolio</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #111;
+      color: white;
+      text-align: center;
+    }
+
+    .navbar {
+      background: #222;
+      padding: 15px;
+    }
+button {
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+    .navbar a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+    }
+
+    h1 {
+      color: yellow;
+    }
+
+    .box {
+      margin-top: 50px;
+    }
+h1 {
+  color: yellow;
+  text-shadow: 0 0 10px yellow;
+}
+    button {
+      padding: 10px 20px;
+      border-radius: 20px;
+      border: none;
+      background: blue;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="navbar">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</div>
+<img src="profile.jpg" width="120" 
+style="border-radius:50%; box-shadow:0 0 20px white; transition:0.3s;"
+onmouseover="this.style.transform='scale(1.1)'"
+onmouseout="this.style.transform='scale(1)'">
+<div class="box">
+  <h1>Mohammad Sohail 😎</h1>
+  <p>Future Software Engineer 💻🔥</p>
+<h2>My Skills 💻</h2>
+
+<p>✔ HTML</p>
+<p>✔ CSS</p>
+<p>✔ JavaScript</p>
+  <button onclick="alert('Hire me 😎')">Hire Me</button>
+</div>
+
+</body>
+</html>
